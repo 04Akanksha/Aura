@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lobster&family=Orbitron:wght@400;600&family=Pacifico&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body class="bg-gradient-to-br from-gray-700 via-slate-800 to-gray-900 ">
+  <!-- Background Music -->
+  <audio autoplay loop>
+    <source src="" type="audio/mp3" />
+    Your browser does not support the audio element.
+  </audio>
+  <!-- Header & Navbar -->
+  <header class=" bg-black/6 backdrop-blur-lg shadow sticky top-0 z-30 text-white">
+    <section class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3">
+      <section class="flex items-center space-x-3">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Logo" class="w-10 h-10 rounded-full">
+        <h1 class="text-2xl text-pink-500 font-bold  tracking-tight font-[Pacifico] cursive tracking-wider">Aura
+        </h1>
+      </section>
+      <nav class="hidden md:flex items-center space-x-6">
+        <a href="/index.html" class="link-green font-medium hover:text-pink-500">Home</a>
+        <a href="/about.html" class="link-green font-medium hover:text-pink-500">About</a>
+        <a href="/contact.html" class="link-green font-medium hover:text-pink-500">Contact</a>
+      </nav>
+      <section class="flex items-center space-x-3">
+        <section class="relative group ml-2">
+          <a href="/profile/index.html"
+            class="link-black flex items-center justify-center w-10 h-10 rounded-full hover:bg-green-50 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="#f6339a"
+              class="w-7 h-7">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M15.75 7.5a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 19.5a7.5 7.5 0 1115 0v.75a.75.75 0 01-.75.75h-13.5a.75.75 0 01-.75-.75V19.5z" />
+            </svg>
+          </a>
+          <section
+            class="absolute left-1/2 -translate-x-1/2 mt-2 px-2 py-1 rounded bg-gray-900 text-white text-xs opacity-0 group-hover:opacity-100 pointer-events-none transition whitespace-nowrap z-10">
+            Profile
+          </section>
+        </section>
+      </section>
+    </section>
+  </header>
+  <!-- Hero Section -->
+  <section class=" py-12 h-[30vh] ">
+    <section class="max-w-4xl mx-auto flex flex-col items-center text-center pt-10">
+      <h2 class="text-5xl font-light text-blue-700 mb-4 animate-bounce">😟 Feeling Anxious?</h2>
+      <p class="text-lg text-white max-w-xl mx-auto">
+        You are safe. You are not alone. Let’s take a moment to breathe together.
+      </p>
+    </section>
+  </section>
+  <!-- Container -->
+  <section class="max-w-5xl mx-auto px-6 py-12 space-y-10">
+    <!-- Breathing GIF -->
+    <section class="flex justify-center">
+      <img src="https://i.pinimg.com/originals/b9/20/89/b92089f48871316e99ebf4422fb13553.gif" alt="Breathe Animation"
+        class="w-72 rounded-xl shadow-lg" />
+    </section>
+
+    <!-- Calming Poem -->
+    <section class="bg-white bg-opacity-80 backdrop-blur-md p-6 rounded-xl shadow-md">
+      <h2 class="text-2xl font-semibold text-blue-600 mb-3">Gentle Poem</h2>
+      <p class="text-lg leading-relaxed">
+        Breathe in calm, let chaos fade,<br>
+        Your fears will pass, don’t be afraid.<br>
+        The storm inside will settle slow,<br>
+        And light within will start to glow.
+      </p>
+    </section>
+    <!-- Poem -->
+    <section class="bg-white bg-opacity-80 backdrop-blur-md rounded-xl shadow-md p-6">
+      <h2 class="text-2xl font-semibold text-blue-600 mb-3"> Small Calming Poem</h2>
+      <p class="text-lg leading-relaxed text-gray-800">
+        Close your eyes and count to ten,<br>
+        Let your heart slow down again.<br>
+        It's okay to feel this way,<br>
+        The storm will always pass one day.
+      </p>
+    </section>
+
+    <!-- Affirmations -->
+    <section class="bg-white bg-opacity-80 backdrop-blur-md rounded-xl shadow-md p-6">
+      <h2 class="text-2xl font-semibold text-blue-600 mb-3">Positive Affirmations</h2>
+      <ul class="list-disc pl-6 text-lg text-gray-700 space-y-2">
+        <li>I am safe and in control.</li>
+        <li>This feeling is temporary.</li>
+        <li>I am stronger than I think.</li>
+        <li>I trust myself to get through this.</li>
+        <li>I breathe in calm, I breathe out stress.</li>
+      </ul>
+    </section>
+
+    <!-- Affirmations Grid -->
+    <section class="grid md:grid-cols-2 gap-4">
+      <section class="bg-blue-100 p-5 rounded-xl shadow text-center">
+        <p class="text-xl font-medium">I am not my thoughts.</p>
+      </section>
+      <section class="bg-gray-100 p-5 rounded-xl shadow text-center">
+        <p class="text-xl font-medium">I am safe and in control.</p>
+      </section>
+      <section class="bg-indigo-100 p-5 rounded-xl shadow text-center">
+        <p class="text-xl font-medium">This feeling is temporary.</p>
+      </section>
+      <section class="bg-blue-200 p-5 rounded-xl shadow text-center">
+        <p class="text-xl font-medium">I can get through this.</p>
+      </section>
+    </section>
+
+    <!-- Calm Image -->
+    <section class="flex justify-center">
+      <img src="https://i.pinimg.com/1200x/49/dd/13/49dd131a2ce128ea7061950b081b912c.jpg" alt="Nature"
+        class="rounded-xl shadow-lg w-full max-w-sm" />
+    </section>
+
+    <!-- Anxiety Checklist -->
+    <section class="bg-white bg-opacity-80 backdrop-blur-md p-6 rounded-xl shadow-md">
+      <h2 class="text-2xl font-semibold text-blue-600 mb-3">Grounding Steps</h2>
+      <ul class="list-disc pl-6 text-lg text-gray-700 space-y-2">
+        <li> Things you can see</li>
+        <li> Things you can touch</li>
+        <li> Things you can hear</li>
+        <li> Things you can smell</li>
+        <li> Thing you can taste</li>
+      </ul>
+    </section>
+  </section>
+  <!-- Footer -->
+  <footer class="text-center mt-12 text-sm text-gray-500">
+    <!-- Social Links -->
+    <section class="flex gap-4 text-2xl items-center justify-center">
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/akanksha-yadav-8634b626b/" target="_blank" title="LinkedIn"
+        class="text-blue-600 hover:text-blue-800 transition">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path
+            d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.761 2.24 5 5 5h14c2.76 0 5-2.239 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.268h-3v-5.604c0-1.336-.024-3.056-1.863-3.056-1.864 0-2.149 1.454-2.149 2.957v5.703h-3v-10h2.881v1.367h.041c.402-.762 1.381-1.563 2.841-1.563 3.039 0 3.6 2.001 3.6 4.604v5.592z" />
+        </svg>
+      </a>
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/akankshayadav04" target="_blank" title="Instagram"
+        class="text-pink-500 hover:text-pink-700 transition">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path
+            d="M12 2.163c3.204 0 3.584.012 4.849.07 1.17.056 1.972.24 2.429.415a4.92 4.92 0 011.675 1.092 4.92 4.92 0 011.092 1.675c.175.457.359 1.259.415 2.429.058 1.265.07 1.645.07 4.849s-.012 3.584-.07 4.849c-.056 1.17-.24 1.972-.415 2.429a4.92 4.92 0 01-1.092 1.675 4.92 4.92 0 01-1.675 1.092c-.457.175-1.259.359-2.429.415-1.265.058-1.645.07-4.849.07s-3.584-.012-4.849-.07c-1.17-.056-1.972-.24-2.429-.415a4.92 4.92 0 01-1.675-1.092 4.92 4.92 0 01-1.092-1.675c-.175-.457-.359-1.259-.415-2.429-.058-1.265-.07-1.645-.07-4.849s.012-3.584.07-4.849c.056-1.17.24-1.972.415-2.429a4.92 4.92 0 011.092-1.675 4.92 4.92 0 011.675-1.092c.457-.175 1.259-.359 2.429-.415 1.265-.058 1.645-.07 4.849-.07zm0-2.163c-3.259 0-3.667.013-4.947.072-1.281.059-2.161.27-2.909.57a7.002 7.002 0 00-2.548 1.662 7.002 7.002 0 00-1.662 2.548c-.3.748-.511 1.628-.57 2.909-.059 1.281-.072 1.689-.072 4.947s.013 3.667.072 4.947c.059 1.281.27 2.161.57 2.909a7.002 7.002 0 001.662 2.548 7.002 7.002 0 002.548 1.662c.748.3 1.628.511 2.909.57 1.281.059 1.689.072 4.947.072s3.667-.013 4.947-.072c1.281-.059 2.161-.27 2.909-.57a7.002 7.002 0 002.548-1.662 7.002 7.002 0 001.662-2.548c.3-.748.511-1.628.57-2.909.059-1.281.072-1.689.072-4.947s-.013-3.667-.072-4.947c-.059-1.281-.27-2.161-.57-2.909a7.002 7.002 0 00-1.662-2.548 7.002 7.002 0 00-2.548-1.662c-.748-.3-1.628-.511-2.909-.57-1.281-.059-1.689-.072-4.947-.072zM12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a3.999 3.999 0 110-7.998 3.999 3.999 0 010 7.998zm6.406-11.845a1.44 1.44 0 11-2.881 0 1.44 1.44 0 012.881 0z" />
+        </svg>
+      </a>
+      <!-- Email -->
+      <a href="akankshayadav8542@gmail.com" title="Email" class="text-gray-700 hover:text-black transition">
+        ✉️
+      </a>
+    </section> <br>
+    <section
+      class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-center">
+      <!-- Logo & Name -->
+      <section class="flex items-center space-x-3 ml-auto">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Logo" class="w-10 h-10 rounded-full">
+        <span class="text-xl text-white font-bold font-[Pacifico] cursive tracking-wider">Aura</span>
+      </section>&nbsp; &nbsp;
+      <!-- Copyright -->
+      <section class="text-sm text-white text-center md:text-center mr-auto">
+        &copy; 2025 Aura made by Akanksha Yadav. All rights reserved.
+      </section>
+    </section>
+  </footer><br>
+</body>
+</html>
